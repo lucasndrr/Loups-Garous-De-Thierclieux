@@ -6,6 +6,7 @@ Site : https://lucasndrr.github.io/Loups-Garous-De-Thierclieux/
 
 - Choisis les cartes (jeu de base, Nouvelle Lune, Personnages, Le Pacte, et quelques rôles en plus). Le site signale les compositions qui posent problème.
 - Il te donne le texte à lire, appel par appel, dans le bon ordre.
+- Les cartes Événement de Nouvelle Lune : le site en tire une chaque matin et rappelle son effet au bon moment.
 - Un carnet pour noter le couple de Cupidon, les potions de la Sorcière, le flair du Renard…
 - Les règles spéciales sont gérées, et l'écran de fin s'affiche tout seul.
 - Charge tes propres photos de cartes : elles s'affichent partout, avec le dos des cartes dans les animations.
