@@ -1,0 +1,29 @@
+# Meneur de Thiercelieux
+
+L'assistant du meneur pour **Les Loups-Garous de Thiercelieux**.
+
+Site : https://lucasndrr.github.io/Loups-Garous-De-Thierclieux/
+
+- Choisis les cartes (jeu de base, Nouvelle Lune, Personnages, Le Pacte, et quelques rôles en plus). Le site signale les compositions qui posent problème.
+- Il te donne le texte à lire, appel par appel, dans le bon ordre.
+- Un carnet pour noter le couple de Cupidon, les potions de la Sorcière, le flair du Renard…
+- Les règles spéciales sont gérées, et l'écran de fin s'affiche tout seul.
+- Ajoute tes propres photos de cartes, et le dos des cartes, pour les animations.
+
+## Installer sur iPhone
+
+Ouvre le site dans Safari, touche **Partager**, puis **Sur l'écran d'accueil**. Après une première ouverture avec du réseau, il marche hors ligne.
+
+## Bon à savoir
+
+- Tes photos et les prénoms des joueurs restent sur ton téléphone. Ils ne sont jamais envoyés ici.
+- Pour passer tes photos d'un téléphone à l'autre : **Photos de mes cartes**, puis **Sauvegarder mes photos** et **Restaurer une sauvegarde**.
+- Site de fan, sans lien avec les éditeurs du jeu. Aucune illustration officielle n'est incluse.
+
+## Fichiers
+
+| Fichier | Rôle |
+|---|---|
+| `index.html` | Tout le site, en un seul fichier |
+| `sw.js` | Le mode hors ligne |
+| `manifest.json`, `icone-*.png` | L'icône sur l'écran d'accueil |
