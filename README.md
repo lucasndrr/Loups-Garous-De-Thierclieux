@@ -5,6 +5,7 @@ L'assistant du meneur pour **Les Loups-Garous de Thiercelieux**.
 Site : https://lucasndrr.github.io/Loups-Garous-De-Thierclieux/
 
 - Choisis les cartes (jeu de base, Nouvelle Lune, Personnages, Le Pacte, et quelques rôles en plus). Le site signale les compositions qui posent problème.
+- Cherche une carte par son nom, avec ou sans accents.
 - Il te donne le texte à lire, appel par appel, dans le bon ordre.
 - Les cartes Événement de Nouvelle Lune : le site en tire une chaque matin et rappelle son effet au bon moment.
 - La table vue du dessus : place les prénoms et les personnages, et le téléphone te guide vers le joueur à regarder.
