@@ -81,7 +81,7 @@ section.ext{padding-block:22px 4px}.ext h2{font-size:32px;margin-bottom:12px}
 <header class="tb"><button class="rd" id="bacc" aria-label="Retour à l'accueil"></button><h1>Composition</h1><div class="jo"><span><b>Joueurs</b><small>Sans le meneur</small></span><span class="step"><button id="pm" aria-label="Un joueur de moins">−</button><b id="pn">8</b><button id="pp" aria-label="Un joueur de plus">+</button></span></div><button class="rd" id="bplus" aria-label="Options"></button></header>
 <div class="wrap intro">
 <div id="resume" hidden><b>Une partie est en cours</b><button class="go" id="bresume">Reprendre</button><button id="bstop">Terminer</button></div>
-<div><div class="hd"><h2>Compositions prêtes</h2></div><div class="hs" id="presets"></div></div>
+<section class="ext" id="pretes" aria-labelledby="tpretes"><div class="hd"><h2 id="tpretes">Compositions prêtes</h2><span id="npretes"></span></div><div id="presets"></div></section>
 </div>
 <div class="fb"><label class="rech"><span id="chic" aria-hidden="true"></span><input id="cherche" type="search" placeholder="Chercher une carte" aria-label="Chercher une carte" autocomplete="off" enterkeyhint="search"></label><div class="hs" id="filt"></div><button class="rd" id="bfl" aria-label="Filtrer par boîte"></button></div>
 <div class="wrap" id="cards"></div>
@@ -607,6 +607,12 @@ dialog{border-radius:6px;background:var(--deep);box-shadow:none}dialog .dh{backg
 }
 @media(max-width:375px){#setup .tb h1{font-size:17px!important;overflow:visible}#setup .tb{padding-inline:8px;gap:4px}}
 @media(max-width:345px){#setup .tb h1{font-size:14px!important}}
+/* compositions prêtes : une section comme les autres, tout est visible sans défiler */
+#pretes .hd{display:flex!important}#pretes .hd>span{white-space:nowrap}@media(max-width:345px){#pretes .hd h2{font-size:23px!important}}
+#pretes{margin:0;padding-block:10px 20px;border-bottom:1px solid var(--line);min-width:0}
+#presets{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 14px;overflow:visible;padding:7px 0;margin:0}
+#presets button{width:auto;min-width:0;white-space:normal}
+@media(min-width:620px){#presets{grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}}
 @media(max-width:619px){.duo h2{font-size:clamp(22px,6.6vw,30px)!important;letter-spacing:-.04em!important}.nav .go{font-size:16px!important;letter-spacing:-.015em}.note>p,#stage p[style*="font-weight:700"]{font-size:18px!important}#filt button{padding-inline:7px!important;font-size:14.5px!important}}
 </style>
 <script>
@@ -1427,6 +1433,7 @@ $('cherche').addEventListener('keydown',e=>{if(e.key==='Enter')e.target.blur()})
 $('chic').innerHTML='<svg class="i" viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="22" stroke-linecap="round"><circle cx="112" cy="112" r="72"/><path d="M166 166l58 58"/></svg>';
 function setup(){
   $('pn').textContent=S.n;
+  $('npretes').textContent=PRE.length+' parties';
   $('presets').innerHTML=PRE.map((p,i)=>{const n=Object.values(p[1]).reduce((a,b)=>a+b,0);const v=Object.keys(p[1]).filter(k=>k!=='villageois'),im=(i===2?['infect','gml','renard']:i===3?['blanc','flute','corbeau']:i===1?['petite','salvateur','loup']:['voyante','loup','sorciere']);return`<button data-pre="${i}" aria-pressed="${memeCompo(p)}"><span class="mf" aria-hidden="true">${im.map(k=>`<i>${pic(k)}</i>`).join('')}</span><span><b>${p[0].split(/,| à /)[0]}</b><small>${n} joueurs</small></span></button>`}).join('');
   const cnt=ROLES.filter(r=>has(r.id)).length+OPTS.filter(o=>S.opt[o[0]]).length;
   const chip=(a,k,e,on)=>`<button data-${a}="${k}" aria-pressed="${on}">${e}</button>`;
