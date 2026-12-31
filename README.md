@@ -27,8 +27,13 @@ Ouvre le site dans Safari, touche **Partager**, puis **Sur l'écran d'accueil**.
 
 ## Fichiers
 
-| Fichier | Rôle |
-|---|---|
-| `index.html` | Tout le site, en un seul fichier |
-| `sw.js` | Le mode hors ligne |
-| `manifest.json`, `icone-*.png`, `favicon.png` | Les icônes |
+- `index.html` : la page
+- `css/style.css`
+- `js/cartes.js`, `js/textes.js`, `js/evenements.js`, `js/fiches.js` : les cartes et les textes
+- `js/regles.js` : ordre des appels, morts, victoires
+- `js/composition.js`, `js/selection.js` : choix des cartes
+- `js/jeu.js`, `js/table.js`, `js/feu.js` : la partie et la table
+- `js/animations.js`, `js/cinema.js`, `js/scenes.js`, `js/vivantes.js` : les animations
+- `sw.js` : le mode hors ligne
+
+Pas de build. Pour tester en local : `python3 -m http.server` puis http://localhost:8000
