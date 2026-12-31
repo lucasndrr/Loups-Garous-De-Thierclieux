@@ -10,8 +10,8 @@ Site : https://lucasndrr.github.io/Loups-Garous-De-Thierclieux/
 - Un carnet pour noter le couple de Cupidon, les potions de la Sorcière, le flair du Renard…
 - Les règles spéciales sont gérées, et l'écran de fin s'affiche tout seul.
 - Touche le **i** d'une carte pour savoir ce qu'elle fait et comment elle interagit avec les autres.
-- Tout le monde voit le même jeu de cartes, intégré au site. Pendant la nuit, chaque rôle a son effet.
-- Charge tes propres photos de cartes : elles s'affichent partout, avec le dos des cartes dans les animations.
+- Pendant la nuit, chaque rôle a son effet.
+- Charge tes propres cartes avant la première partie, avec un fichier ou des photos : elles s'affichent partout, et elles restent sur ton appareil. **Télécharger mes cartes** en fait un fichier pour un autre appareil.
 
 ## Installer sur iPhone
 
